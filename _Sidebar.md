@@ -8,7 +8,6 @@
 - [Home][home]
 
 
--1.000000e+00
 ## Data
 - [ECCC: ECCC][ECCC]
 - [ECCC_CGM: ECCC_CGM][ECCC_CGM]
